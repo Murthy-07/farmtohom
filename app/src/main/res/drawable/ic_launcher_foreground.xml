@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stylized barn + leaf (farming) in white for adaptive icon -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,22 L78,42 L78,82 L30,82 L30,42 Z" />
+    <path
+        android:fillColor="@color/farm_green"
+        android:pathData="M38,82 L38,56 L54,44 L70,56 L70,82 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M48,82 L48,64 L60,64 L60,82 Z" />
+    <path
+        android:fillColor="#C8E6C9"
+        android:pathData="M24,48 Q34,28 44,48 Q54,22 64,48 Q74,28 84,48 L84,52 Q74,36 64,52 Q54,30 44,52 Q34,36 24,52 Z" />
+</vector>

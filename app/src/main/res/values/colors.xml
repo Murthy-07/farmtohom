@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF1A1A1A</color>
+    <color name="white">#FFFFFFFF</color>
+    <!-- Farm / nature theme -->
+    <color name="farm_green">#2E7D32</color>
+    <color name="farm_green_dark">#1B5E20</color>
+    <color name="farm_green_light">#C8E6C9</color>
+    <color name="farm_surface">#F1F8F2</color>
+    <color name="farm_on_surface">#1B1C1B</color>
+    <color name="farm_outline">#B8C9B9</color>
+    <color name="farm_error">#B00020</color>
+    <color name="price_highlight">#C62828</color>
+    <color name="card_surface">#FFFFFF</color>
+    <color name="text_secondary">#5F6368</color>
+</resources>

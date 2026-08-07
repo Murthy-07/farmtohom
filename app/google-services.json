@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "420088455032",
+    "firebase_url": "https://farmtohomeapp-48282-default-rtdb.firebaseio.com",
+    "project_id": "farmtohomeapp-48282",
+    "storage_bucket": "farmtohomeapp-48282.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:420088455032:android:59c5b3920cfb603250f28d",
+        "android_client_info": {
+          "package_name": "com.example.farmtohome"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "420088455032-8gft06ffr7u4hq38e1opdceu41d0h3o3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9fD6tIN8chyro17_PagXOO9PmUO0v6ZE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "420088455032-8gft06ffr7u4hq38e1opdceu41d0h3o3.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

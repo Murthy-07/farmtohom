@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Farmtohome" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/farm_green_light</item>
+        <item name="colorPrimaryDark">@color/farm_green</item>
+        <item name="colorOnPrimary">@color/farm_green_dark</item>
+        <item name="android:statusBarColor">@color/farm_green_dark</item>
+        <item name="android:navigationBarColor">@color/farm_green_dark</item>
+        <item name="android:windowBackground">@drawable/farm_bg</item>
+        <item name="android:windowAnimationStyle">@style/FarmWindowAnimation</item>
+    </style>
+</resources>

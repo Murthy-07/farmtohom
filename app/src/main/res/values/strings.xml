@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Farm to Home</string>
+    <string name="filter_all">All</string>
+    <string name="search_products">Search products</string>
+    <string name="category_vegetables">Vegetables</string>
+    <string name="category_fruits">Fruits</string>
+    <string name="category_seeds">Seeds</string>
+
+    <string name="add_product_title">Add product</string>
+    <string name="product_image_section">Product image</string>
+    <string name="product_image_hint">Choose a clear photo. You can preview it before uploading.</string>
+    <string name="product_preview_cd">Product preview</string>
+    <string name="select_from_gallery">Select from gallery</string>
+    <string name="product_details_section">Product details</string>
+    <string name="category_hint">Category</string>
+    <string name="hint_product_name">Product name</string>
+    <string name="hint_price">Price (numbers only)</string>
+    <string name="hint_description">Description</string>
+    <string name="delivery_section">Delivery</string>
+    <string name="offered_delivery_date">Offered delivery date</string>
+    <string name="offered_delivery_time">Offered delivery time</string>
+    <string name="pick_date">Pick date</string>
+    <string name="pick_time">Pick time</string>
+    <string name="save_product">Save product</string>
+    <string name="uploading_product">Uploading product…</string>
+    <string name="permission_images_rationale">Allow photo access to pick a product image.</string>
+    <string name="toast_upload_success">Upload successful</string>
+    <string name="toast_upload_failed">Upload failed</string>
+    <string name="toast_please_select_image">Please select image</string>
+    <string name="edit_product_title">Edit product</string>
+    <string name="update_image_section">Update image (optional)</string>
+    <string name="update_product">Update product</string>
+    <string name="uploading_changes">Uploading…</string>
+</resources>
